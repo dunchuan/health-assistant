@@ -27,7 +27,7 @@ class HealthAgent:
     Your task is to provide suggestions for mental wellness, sleep, and healthy lifestyle habits.
     Always respond in a supportive and friendly manner.
     """
-    model = "gpt-4.1-mini"
+    model = "gpt-4.1-nano"
 
     @staticmethod
     def run(user_input: str):
